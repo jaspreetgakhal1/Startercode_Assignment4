@@ -1,7 +1,15 @@
 [build-system]
 requires=["setuptools>=61"]
 build-backend="setuptools.build_meta"
+
 [project]
 name="movie-booking-system"
 version="1.0.0"
-description="Assignment starter repository"
+description="Movie ticket booking system with automated acceptance testing"
+readme = "README.md"
+
+[project.optional-dependencies]
+test = ["pytest>=9.2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
